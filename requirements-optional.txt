@@ -21,4 +21,4 @@ voyageai>=0.3.0
 # for cosine similarity / sigmoid. scikit-learn (in requirements.txt)
 # already pulls it in transitively, but it's listed explicitly here since
 # these modules depend on it directly, not just through TfidfIndex.
-numpy>=1.24.0
+numpy>=2.2.6
